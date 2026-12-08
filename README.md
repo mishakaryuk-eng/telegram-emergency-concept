@@ -11,7 +11,7 @@ Requires Xcode 26.3 with the iOS 26 simulator runtime and Metal Toolchain. Open 
    ```sh
    xcrun simctl openurl booted 'tghelpdemo://account/sasha'
    ```
-   Open Michael's chat, type a reply, and tap **Get Directions** on the location card. If the simulator can't open Maps, the demo keeps the card available.
+   Tap **Open** if iOS asks to open Telegram Concept. Then open Michael's chat, type a reply, and tap **Get Directions** on the location card. If the simulator can't open Maps, the demo keeps the card available.
 3. Switch back with `xcrun simctl openurl booted 'tghelpdemo://account/michael'`. Use the exit control to return to the ordinary chat list.
 
 Add `--fresh-demo` under **Product → Scheme → Edit Scheme → Run → Arguments** for a clean run. Omit it when you want to keep simulated conversations between runs. On a clean launch you can also pass `--waiting-for-event` to start in ordinary chats, then open `tghelpdemo://emergency` to trigger the demo alert.
